@@ -1,1 +1,1 @@
-{"balance": 30.43, "todayPct": -15.47, "multiplier": 0.85, "mode": "PAPER", "positions": [{"id": 2, "mint": "3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump", "opened_at": 1797741778, "entry_price": 9.387298578199052e-06, "size_usd": 4.32, "tokens": 460196.292257361, "peak_price": 9.387298578199052e-06, "stop_price": 7.040473933649289e-06, "tp_done": 0, "trail_active": 0, "closed_at": null, "exit_price": null, "exit_reason": null, "pnl_usd": null, "fees_usd": null, "mode": "PAPER"}]}
+{"balance": 33.47, "todayPct": -7.03, "multiplier": 0.93, "mode": "PAPER", "positions": []}
